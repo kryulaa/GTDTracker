@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  background: #0d0d0d;
+}
+
+table th, table td {
+  padding: 8px;
+  text-align: left;
+}
+
+tr {
+  border-bottom: 1px solid #222;
+}
